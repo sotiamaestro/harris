@@ -27,7 +27,8 @@
     "@harris/orchestrator": "workspace:*"
   },
   "dependencies": {
-    "@google/generative-ai": "^0.24.1"
+    "@google/generative-ai": "^0.24.1",
+    "diff": "^10.0.1"
   },
   "description": "Autonomous agent-to-agent swarm framework. Agents do not need humans - they need each other.",
   "main": "./packages/orchestrator/dist/index.js",

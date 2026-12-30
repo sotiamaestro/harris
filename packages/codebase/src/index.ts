@@ -4,6 +4,7 @@ export * from "./file-writer.js";
 export * from "./file-tree.js";
 export * from "./search.js";
 export * from "./diff-engine.js";
+export * from "./diff-formatter.js";
 export * from "./version-tracker.js";
 export * from "./attribution.js";
 export * from "./language-detector.js";
